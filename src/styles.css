@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", sans-serif;
+  background: #fafafa;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  background: #f6f6f6;
+  text-align: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.content {
+  flex: 1;
+  padding-bottom: 60px; /* space for bottom nav */
+}
+
+.repo-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.repo-card {
+  background: white;
+  border-bottom: 1px solid #ddd;
+  width: 100%;
+  /* max-width: 600px; */
+  padding: 15px 20px;
+  box-sizing: border-box;
+}
+
+.repo-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.repo-description {
+  color: #333;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.repo-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.repo-owner {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #555;
+}
+
+.repo-owner img {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+}
+
+.repo-stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #000;
+  font-weight: 500;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #f9f9f9;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-around;
+  padding: 8px 0;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 13px;
+  color: #999;
+}
+
+.nav-item.active {
+  color: #007aff;
+}
+
+.nav-item svg {
+  font-size: 18px;
+  margin-bottom: 2px;
+}
+
+.spinner {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #999;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  animation: spin 1s linear infinite;
+  margin: 10px auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loader p {
+  color: #666;
+  font-size: 14px;
+}
+
+.end-message {
+  color: #777;
+  text-align: center;
+  margin: 20px 0;
+}
